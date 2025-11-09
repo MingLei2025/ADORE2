@@ -1,0 +1,74 @@
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/contribution_calculating.py
+  - numpy
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/text_data_processing.py
+  - scipy
+  - nltk
+  - sklearn
+  - numpy
+  - spacy
+  - keybert
+  - joblib
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/tabular_data_processing.py
+  - numpy
+  - joblib
+  - pandas
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/__init__.py
+  - storytelling
+  - image_data_processing
+  - tabular_data_processing
+  - sparse_matrix_processing
+  - text_data_processing
+  - contribution_calculating
+  - utils
+  - core
+  - visualizing
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/core.py
+  - numpy
+  - joblib
+  - sklearn
+  - scipy
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/abt_storytelling.py
+  - numpy
+  - matplotlib
+  - pandas
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/utils.py
+  - numpy
+  - scipy
+  - pandas
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/preprocessing.py
+  - spellchecker
+  - tensorflow_datasets
+  - pandas
+  - nltk
+  - sklearn
+  - tensorflow
+  - numpy
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/image_data_processing.py
+  - numpy
+  - joblib
+  - cv2
+  - tensorflow
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/storytelling.py
+  - numpy
+  - pandas
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/visualizing.py
+  - pandas
+  - seaborn
+  - numpy
+  - cv2
+  - matplotlib
+
+文件: /Users/leiming/Desktop/ruc_ADORE/ADORE_gitee/adore/sparse_matrix_processing.py
+  - joblib
+  - scipy
+
