@@ -64,10 +64,10 @@ from sklearn.ensemble import RandomForestClassifier
 
 # Train a black-box model (e.g., RandomForest)
 model = RandomForestClassifier()
-model.fit(X_train, y_train)
+model.fit(X, y)
 
 # Explain the model
-adore = ADORE(model=model, X=X_test, data_type='tabular')
+adore = ADORE(model=model, data=X, data_type='tabular')
 contributions, _, _, _, _, _, _, _ = adore.explain()
 ```
 
